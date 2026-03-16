@@ -1,0 +1,22 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python src/param_run.py
+    deps:
+    - path: data/data.csv
+      hash: md5
+      md5: 11efdb133533250f02e85ac1b6b62e9b
+      size: 198501
+    - path: param.yaml
+      hash: md5
+      md5: 694ff31bfdaf458d66f614932817f169
+      size: 44
+    - path: src/param_run.py
+      hash: md5
+      md5: 3cb6c2e74be4beef8f3d65fcf894a01f
+      size: 1094
+    outs:
+    - path: model.pkl
+      hash: md5
+      md5: d79fe9cb207cad01f158adf2187f157b
+      size: 689545

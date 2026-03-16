@@ -1,0 +1,9 @@
+stages:
+  train:
+    cmd: python src/param_run.py
+    deps:
+    - data/data.csv
+    - param.yaml
+    - src/param_run.py
+    outs:
+    - model.pkl
